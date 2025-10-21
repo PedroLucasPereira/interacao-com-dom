@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eventos Dom </title>
+<style>
+    div#area{
+        background-color: rgb(68, 255, 96); 
+        color: rgb(223, 228, 234);
+        width: 200px;
+        height: 200px;
+        line-height: 200px;
+        text-align: center;
+    }
+    h1 {
+        background-color: rgb(66, 253, 79);
+    }
+    
+</style>
+</head>
+<body>
+    <h1> Primeiros eventos em Dom </h1>
+    <div id = "area" onclick= "clicar ()"  onmouseenter="entrar()" onmouseout="sair()">
+        Interaja...  
+    </div>
+    <script>
+        function clicar () {
+        var a = window.document.getElementById('area')
+        a.innerText = 'clicou!'
+        a.style.background = 'red'
+        }
+        function entrar () {
+        var a = window.document.getElementById('area')
+        a.innerText = 'entrou!'
+        }
+        function sair () {
+        var a = window.document.getElementById('area')
+        a.innerText = 'saiu!' 
+        a.style.background = 'green'
+        }
+    </script>
+</body>
+</html>
